@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ebebeb;
+        }
+
+        .logo {
+            font-size: 22px;
+            text-decoration: none;
+        }
+
+        .logo .g { color: #4285f4; }
+        .logo .o1 { color: #ea4335; }
+        .logo .o2 { color: #fbbc05; }
+        .logo .g2 { color: #4285f4; }
+        .logo .l { color: #34a853; }
+        .logo .e { color: #ea4335; }
+
+        .header-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .header-links a {
+            color: #222;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .header-links a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 40px;
+        }
+
+        h1 {
+            color: #d93025;
+            font-size: 20px;
+            font-weight: normal;
+            margin-bottom: 40px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+
+        label {
+            font-size: 13px;
+        }
+
+        input[type="text"],
+        select {
+            padding: 8px;
+            font-size: 13px;
+            border: 1px solid #d9d9d9;
+            width: 100%;
+            max-width: 570px;
+        }
+
+        input[type="text"]:focus,
+        select:focus {
+            outline: none;
+            border-color: #4285f4;
+        }
+
+        select {
+            max-width: 250px;
+        }
+
+        .submit-row {
+            margin-top: 30px;
+            padding-left: 195px;
+        }
+
+        button {
+            padding: 8px 16px;
+            background: #4285f4;
+            color: white;
+            border: 1px solid #3079ed;
+            font-size: 11px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #357ae8;
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .submit-row {
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <a href="index.html" class="logo">
+           <span class="g">B</span><span class="o1">L</span><span class="o2">a</span><span class="g2">n</span><span class="l">g</span><span class="e">o</span>
+        </a>
+        <div class="header-links">
+            <a href="index.html">Google Search</a>
+            <a href="image.html">Image Search</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Advanced Search</h1>
+
+        <form action="https://www.google.com/search" method="get">
+            <div class="form-row">
+                <label>all these words:</label>
+                <input type="text" name="as_q">
+            </div>
+
+            <div class="form-row">
+                <label>this exact word or phrase:</label>
+                <input type="text" name="as_epq">
+            </div>
+
+            <div class="form-row">
+                <label>any of these words:</label>
+                <input type="text" name="as_oq">
+            </div>
+
+            <div class="form-row">
+                <label>none of these words:</label>
+                <input type="text" name="as_eq">
+            </div>
+
+            <div class="submit-row">
+                <button type="submit">Advanced Search</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
